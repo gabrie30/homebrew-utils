@@ -5,21 +5,21 @@
 class Ghorg < Formula
   desc "Quickly clone an entire org/users repositories into one directory"
   homepage "https://github.com/gabrie30/ghorg"
-  version "1.11.18"
+  version "1.11.19"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.18/ghorg_1.11.18_Darwin_x86_64.tar.gz"
-      sha256 "17af3488b22c35fdc5fedd680d9c07156dfb9b0509309308713bfb36884e7d22"
+      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Darwin_x86_64.tar.gz"
+      sha256 "0a3a41a61799300c480143924249b50c4bbb83c4db71f609557a52455334a033"
 
       define_method(:install) do
         bin.install "ghorg"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.18/ghorg_1.11.18_Darwin_arm64.tar.gz"
-      sha256 "d8557124060ac66de2c2cd2fc95ed519cce44f33467fdf6ef693747b436187f8"
+      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Darwin_arm64.tar.gz"
+      sha256 "35c330850da770a58c13ea5c279ebc2f02f65aa1594d3eadb4b54d42b1b3b7d3"
 
       define_method(:install) do
         bin.install "ghorg"
@@ -29,15 +29,15 @@ class Ghorg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.18/ghorg_1.11.18_Linux_x86_64.tar.gz"
-      sha256 "1fd5ff435f551485b1cf2ab8776d0468e5ef90170e1b56a287e12e28b2a23405"
+      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Linux_x86_64.tar.gz"
+      sha256 "249c453b36744f8d2f781bab353156e3a19d4cc658da728b0a3acaf61e0fe974"
       define_method(:install) do
         bin.install "ghorg"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.18/ghorg_1.11.18_Linux_arm64.tar.gz"
-      sha256 "0b4172863153be0377a4ca75b7839a2cb62f52f499e123e6a9d829145815c27d"
+      url "https://github.com/gabrie30/ghorg/releases/download/v1.11.19/ghorg_1.11.19_Linux_arm64.tar.gz"
+      sha256 "43acabb62e98d77864d0d56f2759d111625f6c886960b183c1d7464371e7fa04"
       define_method(:install) do
         bin.install "ghorg"
       end
